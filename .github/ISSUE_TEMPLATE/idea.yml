@@ -1,38 +1,36 @@
-name: "Pomysł / Idea"
-description: "Nowa funkcja albo zmiana w HexaturnOS · A new feature or a change in HexaturnOS"
-labels: ["pomysł / idea", "do sprawdzenia / triage"]
+name: "Idea"
+description: "A new feature or a change in HexaturnOS"
+labels: ["idea", "triage"]
 body:
   - type: markdown
     attributes:
       value: |
-        **PL** Jeden pomysł na zgłoszenie. Chcesz go najpierw omówić? Napisz w Discussions tego repozytorium.
-
-        **EN** One idea per report. Want to talk it over first? Write in this repository's Discussions.
+        One idea per report. Want to talk it over first? Write in this repository's Discussions.
   - type: textarea
     id: problem
     attributes:
-      label: "Jaki problem to rozwiąże? / What problem would it solve?"
-      description: "Co chcesz zrobić na swoim serwerze i co Ci dziś przeszkadza · What you want to do on your server and what gets in the way today"
+      label: "What problem would it solve?"
+      description: "What you want to do on your server and what gets in the way today"
     validations:
       required: true
   - type: textarea
     id: proposal
     attributes:
-      label: "Jak to widzisz? / How do you see it?"
-      description: "Co i gdzie w panelu albo w aplikacji na telefon · What and where in the panel or in the phone app"
+      label: "How do you see it?"
+      description: "What and where in the panel or in the phone app"
     validations:
       required: true
   - type: textarea
     id: today
     attributes:
-      label: "Jak radzisz sobie dziś? (opcjonalnie) / How do you manage today? (optional)"
+      label: "How do you manage today? (optional)"
     validations:
       required: false
   - type: input
     id: version
     attributes:
-      label: "Wersja HexaturnOS (opcjonalnie) / HexaturnOS version (optional)"
-      description: "Aktualizacje → Wersje HexaturnOS · Updates → HexaturnOS versions"
+      label: "HexaturnOS version (optional)"
+      description: "Updates → HexaturnOS versions"
       placeholder: "2026.12.21"
     validations:
       required: false
