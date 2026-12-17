@@ -6,7 +6,7 @@ HexaturnOS is meant for development and testing, not for production. Keep copies
 
 ## Where to report what
 
-- **A bug** — [a new report](../../issues/new/choose), the “Bug” form. First look at the [known issues](KNOWN-ISSUES.md) and search whether somebody has already reported it.
+- **A bug** — [a new report](../../issues/new/choose), the “Bug report” form. First look at the [known issues](KNOWN-ISSUES.md) and search whether somebody has already reported it.
 - **An idea** — [a new report](../../issues/new/choose), the “Idea” form, or a conversation in [Discussions](../../discussions) when you want to talk it over first.
 - **A question, help, showing your own server** — [Discussions](../../discussions).
 - **A security vulnerability — never in public.** Report it privately: [“Report a vulnerability”](../../security/advisories/new) in this repository or by e-mail to security@hexaturnos.org; more in [SECURITY.md](SECURITY.md).
