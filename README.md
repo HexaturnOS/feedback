@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/assets/banner.png" alt="HexaturnOS — build and publish your own applications on your own server" width="100%"></p>
+
 # HexaturnOS — reports
 
 This repository collects HexaturnOS reports: bugs, ideas and questions.
