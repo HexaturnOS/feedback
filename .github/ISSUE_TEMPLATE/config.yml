@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "Pytania i rozmowy / Questions and discussions"
+    url: "https://github.com/HexaturnOS/feedback/discussions"
+    about: "Pytania, pomoc, pomysły do omówienia i pokaz własnych serwerów · Questions, help, ideas to talk over and showing your own servers"
+  - name: "Luka bezpieczeństwa / Security vulnerability"
+    url: "https://hexaturnos.org/bezpieczenstwo#zglos"
+    about: "Nigdy publicznie: napisz na security@hexaturnos.org — ta strona mówi jak · Never in public: write to security@hexaturnos.org — this page says how"
