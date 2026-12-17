@@ -1,26 +1,4 @@
-# Bezpieczeństwo · Security
-
-[Polski](#polski) · [English](#english)
-
-## Polski
-
-**Luki bezpieczeństwa nie zgłaszaj w tym repozytorium** — ani w Issues, ani w Discussions: publiczny wpis pokaże ją wszystkim, zanim powstanie poprawka.
-
-Lukę zgłoś prywatnie, na jeden z dwóch sposobów:
-
-- przyciskiem **[„Report a vulnerability”](../../security/advisories/new)** w zakładce *Security* tego repozytorium — zgłoszenie widzisz tylko Ty i zespół HexaturnOS, a rozmowa o poprawce toczy się w tym samym miejscu;
-- mailem na **security@hexaturnos.org**.
-
-Opisz, czego dotyczy problem, w której wersji HexaturnOS go widzisz i jak go powtórzyć. Sprawdzaj go tylko na własnym serwerze, nigdy na cudzym. Plik zgłoszenia z panelu możesz dołączyć do zgłoszenia: w oknie „Zgłoś problem…” odpowiedz „Tak, może” na pytanie „Czy to może być luka bezpieczeństwa?”, a okno poprowadzi do tego adresu.
-
-- W ciągu 7 dni potwierdzimy, że zgłoszenie do nas dotarło.
-- Potem napiszemy, czy potwierdzamy problem, jak go oceniamy i kiedy spodziewamy się poprawki.
-- Poprawka bezpieczeństwa wychodzi od razu po testach, poza zwykłym rytmem wydań.
-- Razem z poprawką publikujemy biuletyn bezpieczeństwa na stronie [hexaturnos.org/bezpieczenstwo](https://hexaturnos.org/bezpieczenstwo).
-
-Prosimy nie publikować szczegółów, zanim nie będzie poprawki — termin publikacji ustalimy z Tobą. Ten sam kontakt podaje plik `security.txt` w katalogu `.well-known` strony hexaturnos.org.
-
-## English
+# Security
 
 **Do not report a security vulnerability in this repository** — neither in Issues nor in Discussions: a public post shows it to everybody before there is a fix.
 
