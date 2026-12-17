@@ -1,0 +1,11 @@
+[
+  { "name": "błąd / bug", "color": "d73a4a", "description": "Coś nie działa tak, jak powinno · Something does not work as it should" },
+  { "name": "pomysł / idea", "color": "a2eeef", "description": "Nowa funkcja albo zmiana · A new feature or a change" },
+  { "name": "do sprawdzenia / triage", "color": "fbca04", "description": "Nowe, jeszcze nieprzejrzane · New, not yet reviewed" },
+  { "name": "potrzebne informacje / needs info", "color": "d4c5f9", "description": "Czekamy na odpowiedź zgłaszającego · Waiting for the reporter's answer" },
+  { "name": "potwierdzony / confirmed", "color": "e99695", "description": "Błąd odtworzony przez zespół · The team reproduced the bug" },
+  { "name": "znany problem / known issue", "color": "5319e7", "description": "Jest na liście znanych problemów · On the known issues list" },
+  { "name": "sprzęt / hardware", "color": "c5def5", "description": "Dotyczy konkretnego sprzętu · Concerns specific hardware" },
+  { "name": "poprawione / fixed", "color": "0e8a16", "description": "Poprawka jest w wydaniu podanym w komentarzu · The fix is in the release named in a comment" },
+  { "name": "duplikat / duplicate", "color": "cfd3d7", "description": "To samo co inne zgłoszenie · The same as another report" }
+]
