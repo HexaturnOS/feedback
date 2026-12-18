@@ -4,7 +4,7 @@
 
 This repository collects HexaturnOS reports: bugs, ideas and questions.
 
-HexaturnOS is a system for developers: it makes it easy to build and publish your own applications on your own server. That is why we do not recommend it for production use. Keep copies of important data outside the server too.
+HexaturnOS is an operating system for developers: it makes it easy to build and publish your own applications on your own server. That is why we do not recommend it for production use. Keep copies of important data outside the server too.
 
 ## Where to report what
 
