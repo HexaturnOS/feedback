@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        One matter per report. You make the report file in your server's panel: **System → System state → “Report a problem…”** or **“Report this problem”** next to an alert, a task, a compatibility test check or an update. The window shows the whole file before you download it, and “Copy the description” copies a short description for “What happened?”. Opened from the panel, this report already has its title and version.
+        One matter per report. Report it from your server's panel: **System → System state → “Report a problem…”** or **“Report this problem”** next to an alert, a task, a compatibility test check or an update. The window shows the whole report file first; “Has anyone reported it already?” searches the reports here, and “Copy the report and open the bug form” copies the report file and opens this form filled in — the title, the version, what happened, what you were doing and the hardware. Paste the report into “Report file contents” below (Ctrl+V; on a phone, press and hold, then Paste), fill in what is missing and submit it.
 
         **Never report a security vulnerability here:** use “Report a vulnerability” on this repository's Security tab or write to security@hexaturnos.org ([how](https://hexaturnos.org/bezpieczenstwo#zglos)).
   - type: input
@@ -20,14 +20,14 @@ body:
     id: what-happened
     attributes:
       label: "What happened?"
-      description: "You can paste the description from “Copy the description”"
+      description: "The panel fills in the matter of “Report this problem”; otherwise describe it, or paste “Copy the description”"
     validations:
       required: true
   - type: textarea
     id: steps
     attributes:
       label: "What were you doing before it happened?"
-      description: "Step by step. Can it be repeated?"
+      description: "Step by step. Can it be repeated? The panel fills in what you wrote in its window."
       placeholder: |
         1. …
         2. …
@@ -39,27 +39,35 @@ body:
       label: "What should have happened?"
     validations:
       required: true
-  - type: upload
-    id: report-file
-    attributes:
-      label: "Report file from the panel"
-      description: "hexaturn-zgloszenie-….json from “Download the file” — the basic one, without “Add the full system state” (the full one you send privately when we ask for it). When the panel does not open, say so in “What happened?”."
-    validations:
-      required: false
-      accept: ".json"
   - type: input
     id: hardware
     attributes:
       label: "Hardware (optional)"
-      description: "The kind of computer, e.g. a mini PC, a server, a self-built one; the report file already has the processor's and graphics cards' models"
+      description: "The panel fills in the processor, the memory and the graphics cards; add the kind of computer, e.g. a mini PC, a server, a self-built one"
     validations:
       required: false
+  - type: textarea
+    id: report
+    attributes:
+      label: "Report file contents"
+      description: "Paste the report here (Ctrl+V) — the panel copied it when it opened this form. If the panel does not open, write that here."
+      render: text
+    validations:
+      required: true
+  - type: upload
+    id: report-file
+    attributes:
+      label: "More files (optional)"
+      description: "Screenshots or longer logs, if they help. Never the full system state (“Add the full system state”) — that one you send privately when we ask for it."
+    validations:
+      required: false
+      accept: ".png,.jpg,.jpeg,.gif,.txt,.log,.json"
   - type: checkboxes
     id: review
     attributes:
       label: "Before you send"
       options:
-        - label: "When I attach the report file, I reviewed it first in the panel's window — it holds nothing I do not want to show in public."
+        - label: "I reviewed the report in the panel's window before pasting it — it holds nothing I do not want to show in public."
           required: true
         - label: "This is not a security vulnerability — those are reported only privately (Security tab or security@hexaturnos.org)."
           required: true
