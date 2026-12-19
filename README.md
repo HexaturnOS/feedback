@@ -21,8 +21,9 @@ Your server's panel makes a small file that tells us the most: the versions of t
 
 1. **System → System state → “Report a problem…”** — or **“Report this problem”** next to what the problem is about: an alert, a failed task, a compatibility test check with an error or a warning, or a failed update in the Update history.
 2. Add what you were doing before it happened and click “Add the description to the file”.
-3. The window shows **the whole file** before you download it, and the list of what was removed from it: the server's name, accounts, IP and MAC addresses, e-mails, passwords, keys, disks' serial numbers and the names of pools, machines, shares and applications from outside the catalogue (stand-ins). The names of applications from the catalogue stay — review the file before you send it.
-4. “Download the file” saves the file, “Copy the description” copies a short description, and “Open the community” opens the bug form here with the title and the version. Paste the description and attach the file.
+3. The window shows **the whole file** before it goes anywhere, and the list of what was removed from it: the server's name, accounts, IP and MAC addresses, e-mails, passwords, keys, disks' serial numbers and the names of pools, machines, shares and applications from outside the catalogue (stand-ins). The names of applications from the catalogue stay — review the file before you send it.
+4. “Has anyone reported it already?” searches the reports here — if you find the same thing, add to that report instead of opening a new one.
+5. “Copy the report and open the bug form” copies the report file and opens the bug form here already filled in: the title, the version, what happened, what you were doing and the hardware. Paste the report into “Report file contents” (Ctrl+V; on a phone, press and hold, then Paste), review it all and submit it from your own account. When the clipboard does not work, the window shows the report selected — copy it by hand.
 
 **The full system state** (“Add the full system state” in the same window: the whole compatibility test report with its logs and every error of the last 24 hours or 7 days) is not for a public report — do not attach it here. When we need it, we ask for it in the report and say how to send it privately.
 
