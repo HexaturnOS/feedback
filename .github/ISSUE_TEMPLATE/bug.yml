@@ -5,6 +5,8 @@ body:
   - type: markdown
     attributes:
       value: |
+        **First read [what we accept](https://github.com/HexaturnOS/feedback/blob/HEAD/CONTRIBUTING.md).** A report with an archive or a program is closed at once and the file is not opened.
+
         One matter per report. Report it from your server's panel: **System → System state → “Report a problem…”** or **“Report this problem”** next to an alert, a task, a compatibility test check or an update. The window shows the whole report file first; “Has anyone reported it already?” searches the reports here, and “Copy the report and open the bug form” copies the report file and opens this form filled in — the title, the version, what happened, what you were doing and the hardware. Paste the report into “Report file contents” below (Ctrl+V; on a phone, press and hold, then Paste), fill in what is missing and submit it.
 
         **Never report a security vulnerability here:** use “Report a vulnerability” on this repository's Security tab or write to security@hexaturnos.org ([how](https://hexaturnos.org/bezpieczenstwo#zglos)).
@@ -58,10 +60,10 @@ body:
     id: report-file
     attributes:
       label: "More files (optional)"
-      description: "Screenshots or longer logs, if they help. Never the full system state (“Add the full system state”) — that one you send privately when we ask for it."
+      description: "Screenshots (.png, .jpg) or longer logs (.txt, .log), if they help. No archives and no programs. Never the full system state (“Add the full system state”) — that one you send privately when we ask for it."
     validations:
       required: false
-      accept: ".png,.jpg,.jpeg,.gif,.txt,.log,.json"
+      accept: ".png,.jpg,.jpeg,.txt,.log,.json"
   - type: checkboxes
     id: review
     attributes:
@@ -70,4 +72,6 @@ body:
         - label: "I reviewed the report in the panel's window before pasting it — it holds nothing I do not want to show in public."
           required: true
         - label: "This is not a security vulnerability — those are reported only privately (Security tab or security@hexaturnos.org)."
+          required: true
+        - label: "I attached no archive and no program. I know that a report with one is closed at once."
           required: true

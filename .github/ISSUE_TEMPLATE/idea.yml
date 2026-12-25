@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        One idea per report. Want to talk it over first? Write in this repository's Discussions.
+        One idea per report, without archives and programs ([what we accept](https://github.com/HexaturnOS/feedback/blob/HEAD/CONTRIBUTING.md)). Want to talk it over first? Write in this repository's Discussions.
   - type: textarea
     id: problem
     attributes:

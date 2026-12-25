@@ -8,6 +8,8 @@ HexaturnOS is an operating system for developers: it takes care of the server so
 
 We do not recommend it for important production systems — it comes without warranty. Keep copies of important data outside the server too.
 
+**Before you write, read [what we accept](CONTRIBUTING.md)** — one page: which reports we take, which files, and what we close at once.
+
 ## Where to report what
 
 - **A bug** — [a new report](../../issues/new/choose), the “Bug report” form. First look at the [known issues](KNOWN-ISSUES.md) and search whether somebody has already reported it.
@@ -28,5 +30,7 @@ Your server's panel makes a small file that tells us the most: the versions of t
 **The full system state** (“Add the full system state” in the same window: the whole compatibility test report with its logs and every error of the last 24 hours or 7 days) is not for a public report — do not attach it here. When we need it, we ask for it in the report and say how to send it privately.
 
 The server sends nothing by itself — you send the file. To “Could this be a security vulnerability?” answer “Yes, it may”, and the window leads to the security contact instead of here.
+
+**No archives and no programs:** we close a report with one at once and do not open the file ([what we accept](CONTRIBUTING.md#files)).
 
 Do not paste passwords, keys or your server's addresses.
