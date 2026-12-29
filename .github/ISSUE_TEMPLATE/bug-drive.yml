@@ -1,0 +1,88 @@
+name: "Bug report — HexaturnDrive"
+description: "Something in HexaturnDrive does not work as it should"
+labels: ["bug", "triage", "HexaturnDrive"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **First read [what we accept](https://github.com/HexaturnOS/feedback/blob/HEAD/CONTRIBUTING.md).** A report with an archive or a program is closed at once and the file is not opened.
+
+        One matter per report, about HexaturnDrive only. Something in the server itself (pools, network, updates, the panel)? Use the “Bug report — HexaturnOS” form instead.
+
+        **Never report a security vulnerability here:** use “Report a vulnerability” on this repository's Security tab or write to security@hexaturnos.org ([how](https://hexaturnos.org/bezpieczenstwo#zglos)).
+  - type: input
+    id: app-version
+    attributes:
+      label: "HexaturnDrive version"
+      description: "Your server's panel → Applications → HexaturnDrive"
+      placeholder: "2026.12.9"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "HexaturnOS version (optional)"
+      description: "Updates → HexaturnOS versions"
+      placeholder: "2026.12.31"
+    validations:
+      required: false
+  - type: dropdown
+    id: where
+    attributes:
+      label: "Where did it happen?"
+      options:
+        - "In the browser"
+        - "In the phone app"
+        - "Both"
+        - "Somewhere else (say where below)"
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: "What happened?"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "What were you doing before it happened?"
+      description: "Step by step. Can it be repeated?"
+      placeholder: |
+        1. …
+        2. …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "What should have happened?"
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: "Application log lines (optional)"
+      description: "Your server's panel → Applications → HexaturnDrive → Logs: the lines from when it happened. Remove names, addresses, e-mails and anything private first."
+      render: text
+    validations:
+      required: false
+  - type: upload
+    id: files
+    attributes:
+      label: "Screenshots (optional)"
+      description: "Screenshots (.png, .jpg) or longer logs (.txt, .log), if they help — without private data. No archives and no programs."
+    validations:
+      required: false
+      accept: ".png,.jpg,.jpeg,.txt,.log"
+  - type: checkboxes
+    id: review
+    attributes:
+      label: "Before you send"
+      options:
+        - label: "What I paste and attach holds nothing I do not want to show in public."
+          required: true
+        - label: "This is not a security vulnerability — those are reported only privately (Security tab or security@hexaturnos.org)."
+          required: true
+        - label: "I attached no archive and no program. I know that a report with one is closed at once."
+          required: true
