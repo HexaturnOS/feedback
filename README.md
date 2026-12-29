@@ -2,7 +2,7 @@
 
 # HexaturnOS — reports
 
-This repository collects HexaturnOS reports: bugs, ideas and questions.
+This repository collects reports for HexaturnOS and its applications — HexaturnDrive, HexaturnNotes and HexaturnDevLab: bugs, ideas and questions.
 
 HexaturnOS is an operating system for developers: it takes care of the server so you can focus on your applications.
 
@@ -12,8 +12,9 @@ We do not recommend it for important production systems — it comes without war
 
 ## Where to report what
 
-- **A bug** — [a new report](../../issues/new/choose), the “Bug report” form. First look at the [known issues](KNOWN-ISSUES.md) and search whether somebody has already reported it.
-- **An idea** — [a new report](../../issues/new/choose), the “Idea” form, or a conversation in [Discussions](../../discussions) when you want to talk it over first.
+- **A bug in the system** — [a new report](../../issues/new/choose), the “Bug report — HexaturnOS” form. First look at the [known issues](KNOWN-ISSUES.md) and search whether somebody has already reported it.
+- **A bug in an application** — [a new report](../../issues/new/choose), the form with the application's name: “Bug report — HexaturnDrive”, “— HexaturnNotes” or “— HexaturnDevLab”. Each report gets the application's label, so you can [search one application's reports](../../labels).
+- **An idea** — [a new report](../../issues/new/choose), the “Idea” form (it asks whether it is for the system or an application), or a conversation in [Discussions](../../discussions) when you want to talk it over first.
 - **A question, help, showing your own server** — [Discussions](../../discussions).
 - **A security vulnerability — never in public.** Report it privately: [“Report a vulnerability”](../../security/advisories/new) in this repository or by e-mail to security@hexaturnos.org; more in [SECURITY.md](SECURITY.md).
 
