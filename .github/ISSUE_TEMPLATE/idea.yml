@@ -1,23 +1,34 @@
 name: "Idea"
-description: "A new feature or a change in HexaturnOS"
+description: "A new feature or a change in HexaturnOS or one of its applications"
 labels: ["idea", "triage"]
 body:
   - type: markdown
     attributes:
       value: |
         One idea per report, without archives and programs ([what we accept](https://github.com/HexaturnOS/feedback/blob/HEAD/CONTRIBUTING.md)). Want to talk it over first? Write in this repository's Discussions.
+  - type: dropdown
+    id: product
+    attributes:
+      label: "For what?"
+      options:
+        - "HexaturnOS"
+        - "HexaturnDrive"
+        - "HexaturnNotes"
+        - "HexaturnDevLab"
+    validations:
+      required: true
   - type: textarea
     id: problem
     attributes:
       label: "What problem would it solve?"
-      description: "What you want to do on your server and what gets in the way today"
+      description: "What you want to do and what gets in the way today"
     validations:
       required: true
   - type: textarea
     id: proposal
     attributes:
       label: "How do you see it?"
-      description: "What and where in the panel or in the phone app"
+      description: "What and where — in the panel, in the application or in the phone app"
     validations:
       required: true
   - type: textarea
