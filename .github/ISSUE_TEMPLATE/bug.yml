@@ -1,6 +1,6 @@
-name: "Bug report"
+name: "Bug report — HexaturnOS"
 description: "Something in HexaturnOS does not work as it should"
-labels: ["bug", "triage"]
+labels: ["bug", "triage", "HexaturnOS"]
 body:
   - type: markdown
     attributes:
